@@ -66,7 +66,7 @@ Visit `http://localhost:8080` to open the dashboard.
 This project includes step-by-step learning materials covering security theory, architecture, and implementation
 
 | Module | Topic |
-|--------|-------|
+|--------|-------|     
 | [00 - Overview](learn/00-OVERVIEW.md) | Prerequisites and quick start |
 | [01 - Concepts](learn/01-CONCEPTS.md) | Security theory and real-world breaches |
 | [02 - Architecture](learn/02-ARCHITECTURE.md) | System design and data flow |
